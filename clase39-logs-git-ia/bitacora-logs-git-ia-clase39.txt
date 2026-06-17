@@ -1,0 +1,52 @@
+BITÁCORA OPERATIVA - CLASE 39
+Logs, Git e IA responsable
+
+Nombre:LEIDER DAVID RAMOS CARO
+Fecha:16/6/2026
+Entorno: GitHub Codespaces
+
+1. ¿Qué es un log?
+Respuesta:Los LOGS, pueden contener cualquier información, y nos ayudan a diagnosticar nuestro codigo.
+
+2. ¿Por qué un log ayuda a diagnosticar?
+Respuesta: vemos errores, advertencias y ademas el log es diario intimo de la maquina, este escribe cada nota y sabe que paso..
+
+3. ¿Qué diferencia hay entre INFO, WARN y ERROR?
+Respuesta:INFO te dice: "Todo marcha bien por aquí".
+          WARN te advierte: "Ojo, ten cuidado con esto antes de que se rompa".
+          ERROR te grita: "¡Auxilio, algo se rompió y dejó de funcionar!".
+
+4. ¿Qué log observé en la práctica?
+Respuesta:INFO, WARN Y ERROR
+
+5. ¿Qué significa el error observado?
+Respuesta:
+
+6. ¿Qué información sensible no debo compartir en logs?
+Respuesta:Credenciales, email, datos personales, ips.
+
+7. ¿Qué comando de Git usé para revisar cambios?
+Respuesta: git status
+
+8. ¿Qué mensaje de commit usé?
+Respuesta:git commit -m "Clase 39 logs git e IA responsable"
+
+9. ¿Qué consulta segura hice a IA?
+Respuesta:Estoy ejecutando una aplicación Node.js y aparece este error:
+
+ERROR: No se encontró TELEGRAM_BOT_TOKEN.
+
+No estoy pegando mi token real. Explícame qué puede significar este error y qué pasos debería revisar.
+
+10. ¿Qué información oculté antes de consultar a IA?
+Respuesta: tokens, id
+
+11. ¿Qué respondió la IA?
+Respuesta:Ese error significa que tu aplicación está intentando leer una variable de entorno llamada TELEGRAM_BOT_TOKEN, pero no la encuentra o está vacía.
+
+12. ¿Cómo validé la respuesta?
+Respuesta:revisando mi codigo.
+
+13. ¿Qué aprendí sobre trazabilidad?
+Respuesta:es la capacidad de saber que cambio, quien hizo el cambio, cuando se realizo, y poruq se realizo.
+Sin trazabilidad no sabemos quien modifico la informacion, y tal vez no podemos recuperar versiones anteriores. mmgranda

@@ -1,0 +1,18 @@
+CHECKLIST DE IA SEGURA Y TRAZABILIDAD - CLASE 39
+
+[ sì] Comprendí qué es un log.
+[sì ] Identifiqué un mensaje INFO.
+[sì ] Identifiqué un mensaje WARN.
+[sì ] Identifiqué un mensaje ERROR.
+[sì ] Observé un error controlado.
+[NO ] No compartí tokens.
+[NO] No compartí claves.
+[NO ] No compartí datos personales.
+[NO ] No copié logs completos sin revisar.
+[ sì] Anonimicé información sensible.
+[sì ] Usé IA para aclarar un comando o error.
+[sì ] Verifiqué la respuesta de la IA.
+[sì ] Revisé git status.
+[sì ] Confirmé que .env no se sube.
+[sì ] Creé un commit con mensaje claro.
+[sì ] Documenté la práctica en la bitácora.
