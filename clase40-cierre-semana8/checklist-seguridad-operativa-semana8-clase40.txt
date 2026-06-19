@@ -1,0 +1,40 @@
+CHECKLIST DE SEGURIDAD OPERATIVA - SEMANA 8
+Clase 40 - Consolidación de evidencia
+
+Nombre:LEIDER DAVID RAMOS CARO
+Fecha:19/06/2026
+
+[ SÌ] Comprendí qué es un sistema operativo.
+[ SÌ] Usé la terminal para navegar carpetas.
+[SÌ ] Usé pwd.
+[SÌ ] Usé ls.
+[SÌ ] Usé cd.
+[SÌ ] Usé mkdir.
+[SÌ ] Usé touch.
+[ SÌ] Usé cat.
+[ SÌ] Revisé permisos con ls -l.
+[ SÌ] Comprendí propietario, grupo y otros.
+[ SÌ] Comprendí permisos r, w y x.
+[ SÌ] Comprendí los permisos 600, 644, 664, 755 y 777.
+[SÌ ] Comprendí el principio de mínimo privilegio.
+[ SÌ] No usé permisos 777 como solución permanente.
+[ SÌ] Comprendí qué es un proceso.
+[SÌ ] Observé procesos con ps o ps aux.
+[ SÌ] Observé procesos con top.
+[ SÌ] Comprendí cómo detener un proceso con Ctrl + C.
+[ SÌ] Comprendí qué es un log.
+[ SÌ] Diferencié INFO, WARN y ERROR.
+[ SÌ] Comprendí que los logs pueden contener información sensible.
+[ SÌ] Usé Git para registrar cambios.
+[ SÌ] Usé git status.
+[ SÌ] Realicé commit con mensaje claro.
+[ SÌ] Comprendí que .env no debe subirse a GitHub.
+[ SÌ] Agregué .env a .gitignore si apliqué práctica.
+[ SÌ] Comprendí que un token es una credencial sensible.
+[ NO] No publiqué tokens.
+[ NO] No tomé capturas con credenciales visibles.
+[ NO] No usé datos personales reales.
+[ SÌ] Usé IA sin compartir secretos.
+[ SÌ] Comprendí que Telegram puede servir como canal comunitario.
+[ SÌ] Comprendí que no todo debe automatizarse.
+[ SÌ] Documenté mis aprendizajes en la bitácora.
